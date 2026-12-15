@@ -1,11 +1,13 @@
 name: Evening recap
 
 on:
-  schedule:
+  # ⏸️ PAUSED 2026-12-15 (no API credit yet). To turn the evening recap back on,
+  # remove the "# " in front of the two lines "schedule:" and "- cron:" below.
+  # schedule:
     # GitHub uses UTC. 21:15 UTC = 00:15 Istanbul, right after the US close in winter
     # (in summer the US closes an hour earlier, so it arrives at about 00:15 too, an hour after).
     # Monday to Friday only. GitHub often starts scheduled jobs 5-20 minutes late.
-    - cron: "15 21 * * 1-5"
+    # - cron: "15 21 * * 1-5"
   workflow_dispatch: {}   # "Run workflow" button for testing
 
 permissions:

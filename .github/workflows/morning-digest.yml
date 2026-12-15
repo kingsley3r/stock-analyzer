@@ -1,11 +1,13 @@
 name: Morning digest
 
 on:
-  schedule:
+  # ⏸️ PAUSED 2026-12-15 (no API credit yet). To turn the daily morning digest back on,
+  # remove the "# " in front of the two lines "schedule:" and "- cron:" below.
+  # schedule:
     # GitHub uses UTC. 02:40 UTC = 05:40 in Istanbul (UTC+3 all year).
     # GitHub often starts scheduled jobs 5-20 minutes late, and the run
     # takes a few minutes, so the message arrives around 06:00.
-    - cron: "40 2 * * *"
+    # - cron: "40 2 * * *"
   workflow_dispatch: {}   # adds a "Run workflow" button for testing
 
 permissions:
