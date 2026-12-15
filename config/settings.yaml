@@ -9,7 +9,9 @@ ai:
 news_alerts:
   # Notification (and 🔔 inbox message) when important news about a watchlist stock or
   # coin comes in (checked with every dashboard update, every 15 minutes).
-  enabled: true
+  # ⏸️ PAUSED 2026-12-15 (no API credit yet). Set to true (or switch on
+  # "Send news alerts" in the app's ⚙️ Settings) to turn news alerts back on.
+  enabled: false
   max_per_update: 3        # at most this many alerts per update
   window_minutes: 60       # only news from the last hour
   # Quiet time (Istanbul). You can change these in the app: ⚙️ Settings (saved to config/alerts.yaml).
